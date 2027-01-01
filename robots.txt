@@ -31,3 +31,5 @@ Disallow: /
 
 User-agent: *
 Allow: /
+
+Sitemap: https://mdarifrasool.github.io/sitemap.xml
